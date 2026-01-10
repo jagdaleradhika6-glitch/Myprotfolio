@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>OTP Generator App</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .container {
+            width: 300px;
+            margin: 120px auto;
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 8px 15px;
+            margin: 8px;
+            cursor: pointer;
+        }
+
+        input {
+            padding: 8px;
+            width: 90%;
+            margin-top: 10px;
+        }
+
+        #otp {
+            font-weight: bold;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>OTP Generator</h2>
+
+    <button onclick="generateOTP()">Generate OTP</button>
+
+    <div id="otp"></div>
+
+    <input type="text" id="userOtp" placeholder="Enter OTP">
+
+    <button onclick="verifyOTP()">Verify OTP</button>
+
+    <p id="result"></p>
+</div>
+''
+<script>
+    let otp;
+
+    function generateOTP() {
+        otp = Math.floor(1000 + Math.random() * 9000);
+        document.getElementById("otp").innerHTML = "Your OTP: " + otp;
+    }
+
+    function verifyOTP() {
+        let enteredOtp = document.getElementById("userOtp").value;
+
+        if (enteredOtp == otp) {
+            document.getElementById("result").innerHTML = "OTP Verified ✅";
+        } else {
+            document.getElementById("result").innerHTML = "Invalid OTP ❌";
+        }
+    }
+</script>
+
+</body>
+</html>
