@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Radhika Jagdale | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#6366f1;
+  --bg:#eef2ff;
+  --text:#111;
+  --card:rgba(255,255,255,0.85);
+}
+
+body.dark{
+  --bg:#0f172a;
+  --text:#fff;
+  --card:rgba(30,41,59,0.8);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins",sans-serif;
+}
+
+body{
+  background:linear-gradient(-45deg,#e0e7ff,#c7d2fe,#e0f2fe,#fce7f3);
+  background-size:400% 400%;
+  animation:gradient 12s ease infinite;
+  color:var(--text);
+}
+
+@keyframes gradient{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+header{
+  position:fixed;
+  width:100%;
+  padding:12px 40px;
+  display:flex;
+  justify-content:space-between;
+  background:var(--card);
+  backdrop-filter:blur(10px);
+  box-shadow:0 2px 10px rgba(0,0,0,0.08);
+  z-index:1000;
+}
+
+nav a{
+  margin-left:18px;
+  text-decoration:none;
+  color:var(--text);
+  font-weight:600;
+}
+
+.toggle{
+  cursor:pointer;
+}
+
+section{
+  max-width:900px;
+  margin:auto;
+  padding:90px 20px 40px;
+}
+
+.hero{
+  text-align:center;
+  padding-top:130px;
+}
+
+.hero h1{
+  font-size:40px;
+}
+
+.typing{
+  color:var(--primary);
+  font-weight:600;
+  margin-top:8px;
+}
+
+.btn{
+  padding:10px 18px;
+  background:var(--primary);
+  color:white;
+  border:none;
+  border-radius:6px;
+  margin:10px 6px;
+  text-decoration:none;
+  display:inline-block;
+  font-size:14px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.07);
+}
+
+.card{
+  background:var(--card);
+  padding:22px;
+  border-radius:12px;
+  margin-top:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+.projects{
+  display:grid;
+  gap:18px;
+}
+
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.skill{
+  padding:8px 14px;
+  background:var(--card);
+  border-radius:20px;
+  font-size:13px;
+  box-shadow:0 3px 8px rgba(0,0,0,0.08);
+}
+
+.fade{
+  opacity:0;
+  transform:translateY(30px);
+  transition:0.8s;
+}
+
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h3>Radhika</h3>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+    <span class="toggle" onclick="toggleTheme()">🌙</span>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Radhika Jagdale</h1>
+  <h3 class="typing"></h3>
+  <a class="btn" href="mailto:jagdalrradhika6@gmail.com">Email</a>
+  <a class="btn" href="tel:8625974933">Call</a>
+</section>
+
+<section id="about" class="fade">
+  <div class="card">
+    <h2>About Me</h2>
+    <ul>
+      <li>Final-year engineering student focused on Java and full-stack development.</li>
+      <li>Built real-world projects like a job portal and e-commerce chatbot.</li>
+      <li>Strong foundation in DSA, OOP, and database design.</li>
+      <li>Actively seeking software developer and internship opportunities.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects" class="fade">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>Smart Chatbot for E-commerce</h3>
+      <p>
+        Built an interactive chatbot interface to assist users with product search and queries.
+        Designed a responsive UI to improve user experience and navigation.
+      </p>
+      <small>Tech: HTML, CSS, JavaScript</small>
+    </div>
+
+    <div class="card">
+      <h3>Job Portal (Full Stack)</h3>
+      <p>
+        Developed a full-stack job portal where recruiters post jobs and users apply.
+        Implemented authentication, job listings, and database integration.
+      </p>
+      <small>Tech: Java, Spring Boot, MySQL, HTML, CSS, JS</small>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="fade">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">Java</div>
+    <div class="skill">Spring Boot</div>
+    <div class="skill">MySQL</div>
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">DSA</div>
+    <div class="skill">Git</div>
+  </div>
+</section>
+
+<section id="contact" class="fade">
+  <div class="card" style="text-align:center;">
+    <h2>Contact</h2>
+    <p>Email: jagdalrradhika6@gmail.com</p>
+    <p>Phone: 8625974933</p>
+
+    <a class="btn" href="https://github.com/jagdaleradhika6-glitch" target="_blank">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/radhikajagdale" target="_blank">LinkedIn</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Radhika Jagdale
+</footer>
+
+<script>
+function toggleTheme(){
+  document.body.classList.toggle("dark");
+}
+
+const roles=["Java Developer","Full Stack Enthusiast","Problem Solver"];
+let i=0,j=0,del=false;
+
+function type(){
+  let current=roles[i];
+  document.querySelector(".typing").textContent=current.substring(0,j);
+
+  if(!del && j<current.length){j++;setTimeout(type,80);}
+  else if(del && j>0){j--;setTimeout(type,40);}
+  else{
+    del=!del;
+    if(!del)i=(i+1)%roles.length;
+    setTimeout(type,900);
+  }
+}
+type();
+
+const faders=document.querySelectorAll(".fade");
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting)e.target.classList.add("show");
+  });
+});
+faders.forEach(f=>observer.observe(f));
+</script>
+
+</body>
+</html>
